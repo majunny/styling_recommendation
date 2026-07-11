@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Personal Notes / Documentations
+ppt.txt
+
+# AI Model Files
+*.pt
+*.pth
+
+# Large Dataset Data / JSONs
+**/gnn_data.json
+
+# Dataset Image Directories
+app/src/main/assets/images/
+app/clothapp/images/
+app/clothapp/img/
+app/last_cloth/images/

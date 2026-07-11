@@ -1,0 +1,16 @@
+{
+  "ckpt_path": "archive/polyvore_outfits/gnn_sage_bipartite_with_cnn.pt",
+  "coordi_jsonl": "data/coordi_items.jsonl",
+  "T": 0.03,
+  "mass": 0.65,
+  "max_k": 50,
+  "a": 3.4554710388183594,
+  "b": -2.139738082885742,
+  "auc_raw": 0.932004,
+  "pos_mean_raw": 0.8927719593048096,
+  "neg_mean_raw": 0.03205874189734459,
+  "auc_prob": 0.932004,
+  "seed": 42,
+  "n_pos": 500,
+  "n_neg": 500
+}
