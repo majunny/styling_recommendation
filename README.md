@@ -2,7 +2,7 @@
 
 모바일 환경에서 의류 추천을 수행하는 GNN 및 ResNet 기반 안드로이드 어플리케이션 프로젝트입니다.
 
-[![Hugging Face Badge](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-orange?style=for-the-badge)](https://huggingface.co/majunny/styling_recommendation_model)
+[![Hugging Face Badge](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-orange?style=for-the-badge)](https://huggingface.co/majun2442/styling_recommendation_model)
 
 ---
 
@@ -12,7 +12,7 @@
 애플리케이션을 정상적으로 빌드하고 실행하기 위해서는 아래 안내에 따라 대용량 파일들을 다운로드하여 수동으로 배치해야 합니다.
 
 ### 1. AI 모델 및 데이터 다운로드
-[Hugging Face Repository](https://huggingface.co/majunny/styling_recommendation_model)에 접속하여 아래 파일들과 이미지 데이터셋을 다운로드합니다.
+[Hugging Face Repository](https://huggingface.co/majun2442/styling_recommendation_model)에 접속하여 아래 파일들과 이미지 데이터셋을 다운로드합니다.
 
 * **가중치 및 데이터 파일**:
   * `my_fashion_resnet_3.0.pt`
